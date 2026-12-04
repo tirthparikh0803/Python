@@ -1,189 +1,64 @@
-# Day 1 – Python Programming Fundamentals 🐍
+# Python Day 2 Assignment
 
-## 📌 Overview
-Today, I started my Python programming learning journey as part of my internship.
+A beginner-friendly Python assignment covering data types, operators, input/output, practical programs, logic-building exercises, and an electricity bill calculator mini project.
 
-I focused on understanding Python fundamentals, basic syntax, data types, operators, and user input/output.
+## Project structure
 
-## 📚 Topics Learned
-
-### 1. Introduction to Python
-- Python is a high-level, interpreted programming language.
-- It is used in web development, automation, AI, machine learning, and data science.
-- Python has simple and readable syntax.
-
-### 2. Variables
-Variables are used to store data.
-
-```python
-name = "Tirth"
-age = 21
-city = "Ahmedabad"
-
-print(name)
-print(age)
-print(city)
-```
-
-### 3. Python Data Types
-
-| Data Type | Example |
-|---|---|
-| Integer | 10 |
-| Float | 10.5 |
-| String | "Hello" |
-| Boolean | True / False |
-
-Example:
-
-```python
-a = 10
-b = 10.5
-c = "Python"
-d = True
-
-print(type(a))
-print(type(b))
-print(type(c))
-print(type(d))
-```
-
-### 4. Difference Between = and ==
-
-- `=` is an assignment operator.
-- `==` is a comparison operator.
-
-```python
-a = 10
-b = 10
-
-print(a == b)
-```
-
-Output: `True`
-
-### 5. Difference Between == and is
-
-- `==` checks whether two values are equal.
-- `is` checks whether two references point to the same object.
-
-```python
-a = [1, 2, 3]
-b = [1, 2, 3]
-
-print(a == b)  # True
-print(a is b)  # False
-```
-
-### 6. Logical Operators
-
-Python has three main logical operators:
-
-- AND
-- OR
-- NOT
-
-```python
-a = 10
-b = 20
-
-print(a < 15 and b > 15)
-print(a > 15 or b > 15)
-print(not(a > 15))
-```
-
-### 7. Membership Operators
-
-- `in` checks whether an element exists.
-- `not in` checks whether an element does not exist.
-
-```python
-fruits = ["apple", "banana", "mango"]
-
-print("apple" in fruits)
-print("orange" not in fruits)
-```
-
-### 8. Type Conversion
-
-Type conversion means converting one data type into another.
-
-```python
-a = "100"
-
-b = int(a)
-
-print(b)
-print(type(b))
-```
-
-### 9. Input and Output
-
-- `input()` takes information from the user.
-- `print()` displays information.
-
-```python
-name = input("Enter your name: ")
-
-print("Welcome", name)
-```
-
-### 10. Difference Between / and //
-
-- `/` performs normal division.
-- `//` performs floor division.
-
-```python
-a = 10
-b = 3
-
-print(a / b)
-print(a // b)
-```
-
-Output:
 ```text
-3.3333333333333335
-3
+Python_Day_2_Assignment/
+├── 01_Concept_Revision/
+│   └── concept_revision.md
+├── 02_Practical_Assignments/
+│   ├── 01_calculator.py
+│   ├── 02_student_marks.py
+│   ├── 03_age_checker.py
+│   ├── 04_shopping_bill.py
+│   ├── 05_number_comparison.py
+│   ├── 06_login_validation.py
+│   ├── 07a_membership_operators.py
+│   ├── 07b_identity_operators.py
+│   ├── 07c_comparison_operators.py
+│   └── 07d_logical_operators.py
+├── 03_Logic_Building/
+│   ├── 01_swap_numbers.py
+│   ├── 02_celsius_to_fahrenheit.py
+│   ├── 03_circle_area.py
+│   ├── 04_even_odd.py
+│   ├── 05_simple_interest.py
+│   ├── 06_last_digit.py
+│   ├── 07_seconds_conversion.py
+│   └── 08_number_range.py
+├── 04_Mini_Project/
+│   └── electricity_bill.py
+└── 05_Interview_Questions/
+    └── answers.md
 ```
 
-## 💻 Practical Programs
+## Requirements
+- Python 3.10 or later recommended.
+- No third-party packages are required.
 
-### Program 1: Addition of Two Numbers
+## How to run
+Open this folder in VS Code. Open a terminal in the project folder and run a file, for example:
 
-```python
-num1 = int(input("Enter first number: "))
-num2 = int(input("Enter second number: "))
-
-result = num1 + num2
-
-print("Addition:", result)
+```bash
+python 02_Practical_Assignments/01_calculator.py
 ```
 
-### Program 2: Even or Odd Number
+On some systems, use `python3` instead of `python`.
 
-```python
-number = int(input("Enter a number: "))
+## Electricity bill slab rates
+- First 100 units: ₹3 per unit
+- Next 100 units (101–200): ₹5 per unit
+- Next 100 units (201–300): ₹7 per unit
+- Units above 300: ₹10 per unit
 
-if number % 2 == 0:
-    print("Even Number")
-else:
-    print("Odd Number")
-```
+The bill uses progressive slab calculation. For 250 units, the total is ₹1,150.
 
-## 🎯 Key Learnings
+## Notes
+- These are learning exercises. Try running each file and testing different inputs.
+- The electricity bill project rejects negative unit values.
+- Student marks are validated to be between 0 and 100.
 
-- Understood Python fundamentals.
-- Learned variables and data types.
-- Practiced operators and expressions.
-- Understood type conversion.
-- Learned user input and output.
-- Practiced basic Python programs.
-
-## 🚀 Day 1 Outcome
-
-Successfully completed the introduction to Python programming and practiced basic Python concepts with practical examples.
-
-**Learning Status:** Day 1 Completed ✅
-
-#Python #PythonProgramming #LearningJourney #Internship #Coding #100DaysOfCode
+## Author
+Add your name here before publishing.
